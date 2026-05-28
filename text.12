@@ -1,0 +1,8 @@
+---
+-  hosts:  local user
+   taskas:
+   -  name:  user add 
+      user: 
+        name:  pawan 
+        state: present
+...
